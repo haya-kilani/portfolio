@@ -1,0 +1,3 @@
+# Include published WordPress modules even when globally ignored.
+!**/dist/
+!**/dist/**
